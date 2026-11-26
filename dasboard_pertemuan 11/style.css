@@ -29,6 +29,9 @@ body {
     margin: 0.2rem 0.75rem;
     font-weight: 400;
 }
+#sidebar.collapsed {
+    margin-left: calc(-1 * var(--sidebar-width));
+}
 .sidebar-nav .nav-link.active {
     background: var(--active-menu);
     color: white;
